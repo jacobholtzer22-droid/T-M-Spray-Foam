@@ -23,7 +23,7 @@ const config: Config = {
         'on-accent': 'var(--c-on-accent)',
       },
       fontFamily: {
-        heading: ['var(--font-heading)', 'Georgia', 'serif'],
+        heading: ['var(--font-heading)', 'Arial Narrow', 'sans-serif'],
         body: ['var(--font-body)', 'ui-sans-serif', 'system-ui', 'sans-serif'],
       },
       borderRadius: {
@@ -35,7 +35,7 @@ const config: Config = {
         site: 'var(--shadow)',
       },
       fontSize: {
-        hero: ['clamp(2.5rem, 6vw, 4.5rem)', { lineHeight: '1.02', letterSpacing: '-0.01em' }],
+        hero: ['clamp(2.4rem, 5vw, 4rem)', { lineHeight: '0.98', letterSpacing: '0' }],
       },
       maxWidth: { page: '72rem' },
     },

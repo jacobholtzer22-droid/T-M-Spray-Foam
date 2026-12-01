@@ -16,15 +16,15 @@ export default function MobileCallBar() {
     <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 border-t border-line bg-surface md:hidden">
       <a
         href={`tel:${config.phone}`}
-        className="flex min-h-[3.5rem] items-center justify-center text-base font-semibold text-primary-dark"
+        className="flex min-h-[3.5rem] items-center justify-center font-heading text-xl font-bold uppercase tracking-wider text-primary-dark"
       >
         Call {config.phoneDisplay}
       </a>
       <Link
         href="/contact"
-        className="flex min-h-[3.5rem] items-center justify-center bg-accent text-base font-semibold text-on-accent"
+        className="flex min-h-[3.5rem] items-center justify-center bg-accent font-heading text-xl font-bold uppercase tracking-wider text-on-accent"
       >
-        Free Quote
+        Free Estimate
       </Link>
     </div>
   )

@@ -14,10 +14,10 @@ export default function Footer() {
   const profiles = Object.entries(config.profiles).filter((e): e is [string, string] => typeof e[1] === 'string')
 
   return (
-    <footer className="mt-16 border-t border-line bg-primary-dark text-on-primary">
+    <footer className="border-t-4 border-accent bg-primary-dark text-on-primary">
       <div className="mx-auto grid max-w-page gap-10 px-4 py-12 sm:px-6 md:grid-cols-4">
         <div>
-          <p className="font-heading text-lg font-bold">{config.displayName}</p>
+          <p className="font-heading text-2xl font-bold uppercase tracking-wide">{config.displayName}</p>
           <p className="mt-2 text-sm opacity-80">{config.tagline}</p>
           <p className="mt-4 text-sm">
             <Phone className="text-on-primary" />
@@ -39,7 +39,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <p className="text-sm font-semibold uppercase tracking-wide opacity-70">Services</p>
+          <p className="font-heading text-base font-bold uppercase tracking-[0.2em] opacity-70">Services</p>
           <ul className="mt-3 space-y-2 text-sm">
             {config.services.map((s) => (
               <li key={s.slug}>
@@ -52,7 +52,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <p className="text-sm font-semibold uppercase tracking-wide opacity-70">Service Areas</p>
+          <p className="font-heading text-base font-bold uppercase tracking-[0.2em] opacity-70">Service Areas</p>
           <ul className="mt-3 space-y-2 text-sm">
             {config.serviceAreas.map((a) => (
               <li key={a.slug}>
@@ -67,7 +67,7 @@ export default function Footer() {
         <div>
           {config.hours && (
             <>
-              <p className="text-sm font-semibold uppercase tracking-wide opacity-70">Hours</p>
+              <p className="font-heading text-base font-bold uppercase tracking-[0.2em] opacity-70">Hours</p>
               <ul className="mt-3 space-y-1 text-sm">
                 {config.hours.map((h) => (
                   <li key={h.day} className="flex justify-between gap-4">

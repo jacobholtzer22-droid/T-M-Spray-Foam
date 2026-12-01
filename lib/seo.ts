@@ -39,14 +39,16 @@ export function buildTitle(args: Pick<BuildMetadataArgs, 'kind' | 'service' | 'a
   const { displayName, primaryCity, primaryState, primaryService } = config
   switch (args.kind) {
     case 'home':
-      return `${displayName} | ${primaryService.name} in ${primaryCity}, ${primaryState}`
+      return `${primaryService.name} in ${primaryCity}, ${primaryState} | ${displayName}`
     case 'service':
       if (!args.service) throw new Error('buildTitle: kind "service" needs a service')
-      return `${args.service.name} in ${primaryCity} | ${displayName}`
+      // The lead service targets the region keyword; the rest target the base town.
+      if (args.service.slug === primaryService.slug) return `${args.service.name} in Southern Illinois | ${displayName}`
+      return `${args.service.name} in ${primaryCity}, ${primaryState} | ${displayName}`
     case 'area':
       if (!args.area) throw new Error('buildTitle: kind "area" needs an area')
       // Areas inside primaryState carry state: null and resolve to it, so they render unchanged.
-      return `${primaryService.name} in ${args.area.name}, ${args.area.state ?? primaryState} | ${displayName}`
+      return `Insulation Contractor in ${args.area.name}, ${args.area.state ?? primaryState} | ${displayName}`
     case 'services':
       return `All Services in ${primaryCity} | ${displayName}`
     case 'about':
