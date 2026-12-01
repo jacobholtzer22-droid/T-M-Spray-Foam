@@ -9,7 +9,8 @@ export default function Reviews() {
   if (config.reviews.length === 0) return null
   return (
     <section className="mx-auto max-w-page px-4 py-16 md:py-24 sm:px-6">
-      <h2 className="font-heading text-3xl font-bold text-primary-dark">What Customers Say</h2>
+      <p className="eyebrow">Reviews</p>
+      <h2 className="mt-2 text-4xl font-bold text-primary-dark md:text-5xl">What Customers Say</h2>
       <div className="mt-8 grid gap-6 md:grid-cols-2">
         {config.reviews.map((r) => (
           <blockquote key={`${r.author}-${r.url}`} className="rounded-site border border-line bg-surface p-6">

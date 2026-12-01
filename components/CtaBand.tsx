@@ -1,22 +1,27 @@
 import Link from 'next/link'
 import { config } from '@/lib/config'
-import Phone from './Phone'
 
 export default function CtaBand({ heading }: { heading?: string }) {
   return (
-    <section className="border-t-2 border-primary-dark bg-primary-soft">
-      <div className="mx-auto flex max-w-page flex-col items-start justify-between gap-8 px-4 py-16 sm:px-6 md:flex-row md:items-center md:py-24">
-        <div>
-          <h2 className="font-heading text-3xl font-bold text-primary-dark md:text-4xl">
+    <section className="border-t-4 border-primary-dark bg-primary-soft">
+      <div className="mx-auto grid max-w-page gap-8 px-4 py-16 sm:px-6 md:grid-cols-5 md:items-center md:py-24">
+        <div className="md:col-span-3">
+          <p className="eyebrow">Free estimate</p>
+          <h2 className="mt-2 text-4xl font-bold text-primary-dark md:text-6xl">
             {heading ?? `Ready to get started in ${config.primaryCity}?`}
           </h2>
-          <p className="mt-3 text-base text-muted md:text-lg">
-            Call <Phone className="text-primary-dark" /> or send a message and we will get back to you with a quote.
+          <p className="mt-4 max-w-xl text-lg text-ink">
+            Tell us where the building is and what you need done. We will get back to you with a quote.
           </p>
         </div>
-        <Link href="/contact" className="rounded-site bg-accent px-6 py-3.5 text-base font-semibold text-on-accent hover:bg-accent-dark">
-          Request a Free Quote
-        </Link>
+        <div className="flex flex-col items-start gap-4 md:col-span-2 md:items-end">
+          <Link href="/contact" className="btn">
+            Get a Free Estimate
+          </Link>
+          <a href={`tel:${config.phone}`} className="font-heading text-4xl font-bold tracking-wide text-primary-dark hover:text-accent md:text-5xl">
+            {config.phoneDisplay}
+          </a>
+        </div>
       </div>
     </section>
   )

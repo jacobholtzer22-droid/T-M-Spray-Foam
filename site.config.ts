@@ -69,7 +69,7 @@ const siteConfig = {
       slug: 'spray-foam-insulation',
       name: 'Spray Foam Insulation',
       shortDescription:
-        'Spray foam insulation installed anywhere in the service area, which reaches St. Louis, Missouri and Evansville, Indiana. Call for a quote.',
+        'Spray foam seals and insulates attics, walls, barns and shops. Open-cell and closed-cell options, quoted job by job across southern Illinois.',
       priceFrom: null,
       priceNote: null,
       image: 'IMG_6416.jpeg',
@@ -86,13 +86,25 @@ const siteConfig = {
           q: 'How do I get a price for my building?',
           a: 'We do not publish a starting price. Every building is quoted directly, so call or send the contact form and we will get you a number.',
         },
+        {
+          q: 'What is the difference between open-cell and closed-cell spray foam?',
+          a: 'Open-cell foam is typically softer and lighter and is often used in walls and attic roof decks. Closed-cell foam is typically denser and more rigid and is often used on roofs, pole barns and metal buildings. We help you choose at the estimate.',
+        },
+        {
+          q: 'Where can spray foam insulation be installed?',
+          a: 'It is typically used in attic roof decks, exterior walls in new framing, pole barns, shops, garages, additions and crawl spaces. Call and tell us about your building.',
+        },
+        {
+          q: 'What happens when I call for an estimate?',
+          a: 'We take your address and what you want insulated, then arrange a look at the building and quote the job.',
+        },
       ],
     },
     {
       slug: 'injection-insulation',
       name: 'Injection Insulation',
       shortDescription:
-        'Injection insulation installed anywhere in the service area across southern Illinois. Call or send the contact form and we will quote the job.',
+        'Insulation pumped into existing walls through small holes, so finished walls stay in place. Quoted job by job across southern Illinois.',
       priceFrom: null,
       priceNote: null,
       image: null,
@@ -109,13 +121,21 @@ const siteConfig = {
           q: 'How is injection insulation priced?',
           a: 'There is no published starting price. Pricing depends on the job, so call or use the contact form and we will quote it for you.',
         },
+        {
+          q: 'How does injection insulation work?',
+          a: 'Small holes are made in a closed wall, insulation is pumped into the cavity, and the holes are patched. It is typically used when you do not want to open finished walls.',
+        },
+        {
+          q: 'When is injection insulation a good fit?',
+          a: 'It typically fits older houses and additions with empty or partly filled wall cavities and finished walls you want to leave alone.',
+        },
       ],
     },
     {
       slug: 'batt-and-roll-insulation',
       name: 'Batt & Roll Insulation',
       shortDescription:
-        'Batt, rolled and reflective insulation installed or upgraded anywhere in the service area. Call or send the contact form and we will quote the job.',
+        'Batt, rolled and reflective insulation, installed new or upgraded over what is there. Quoted job by job across southern Illinois.',
       priceFrom: null,
       priceNote: null,
       image: null,
@@ -132,13 +152,21 @@ const siteConfig = {
           q: 'Which towns do you work in?',
           a: 'Mount Vernon, Illinois is our base and we cover southern Illinois plus Evansville, Indiana and St. Louis, Missouri. Get in touch to check yours.',
         },
+        {
+          q: 'What is the difference between batts, rolls and reflective insulation?',
+          a: 'Batts are pre-cut blankets, rolls are long blankets cut to length, and reflective insulation is a foil-faced layer that typically works against radiant heat. Many jobs combine types.',
+        },
+        {
+          q: 'Should I choose batts or spray foam?',
+          a: 'It depends on the building. Batts typically suit plain, standard framing, while spray foam is often chosen where sealing air leaks or filling odd shapes matters most. We go over both at the estimate.',
+        },
       ],
     },
     {
       slug: 'soundproofing',
       name: 'Soundproofing Service',
       shortDescription:
-        'Soundproofing work anywhere in the service area across southern Illinois. Call or send the contact form and we will come and quote the room.',
+        'Quieter rooms through insulation, sealing and added mass in walls and ceilings. We look at the room first and quote the job.',
       priceFrom: null,
       priceNote: null,
       image: null,
@@ -155,6 +183,14 @@ const siteConfig = {
           q: 'Where do you take soundproofing jobs?',
           a: 'We are based in Mount Vernon, Illinois and travel across southern Illinois plus Evansville, Indiana and St. Louis, Missouri.',
         },
+        {
+          q: 'What reduces noise between rooms?',
+          a: 'Insulation in the wall cavity, sealing gaps, added mass such as a second layer of drywall, and separating the two faces of a wall typically all help. The right mix depends on the room.',
+        },
+        {
+          q: 'Can soundproofing make a room completely silent?',
+          a: 'No method does that. A quieter bedroom, office or media room is the realistic goal, and we talk through what to expect for your room.',
+        },
       ],
     },
     // Added 2026-09-10 from CLIENT: "he does house construction, kitchen
@@ -168,7 +204,7 @@ const siteConfig = {
       slug: 'house-construction',
       name: 'House Construction',
       shortDescription:
-        'House construction taken on across the service area, which runs from Mount Vernon out to St. Louis and Evansville. Call to talk through your build.',
+        'New houses, additions and outbuildings, built from the ground up and quoted directly. Call to talk through your project.',
       priceFrom: null,
       priceNote: null,
       image: null,
@@ -188,13 +224,21 @@ const siteConfig = {
           q: 'How is a build priced?',
           a: 'No starting price is published. Every build is different, so we quote it directly. Call or send the contact form to get that started.',
         },
+        {
+          q: 'What does a house build typically involve?',
+          a: 'Plans and permits, site work, foundation, framing, roof and exterior, plumbing, electrical and heating and cooling, insulation, then drywall, trim, flooring and paint.',
+        },
+        {
+          q: 'Do you build additions and outbuildings?',
+          a: 'Call and describe what you have in mind. Additions, garages and shops share most steps with a house build.',
+        },
       ],
     },
     {
       slug: 'kitchen-remodeling',
       name: 'Kitchen Remodeling',
       shortDescription:
-        'Kitchen remodeling anywhere in the service area across southern Illinois. Call or send the contact form and we will come and look at the room.',
+        'Kitchen remodels from cabinets and counters to opened-up layouts. We come and look at the room, then quote the job.',
       priceFrom: null,
       priceNote: null,
       image: null,
@@ -214,13 +258,21 @@ const siteConfig = {
           q: 'Which towns do you remodel in?',
           a: 'Mount Vernon, Illinois is our base and we cover southern Illinois plus Evansville, Indiana and St. Louis, Missouri. Get in touch to check yours.',
         },
+        {
+          q: 'What does a kitchen remodel typically involve?',
+          a: 'Taking out the old kitchen, any wall, plumbing and electrical changes, insulating and closing the walls, then flooring, cabinets, counters and paint.',
+        },
+        {
+          q: 'Does moving the sink or a wall add work?',
+          a: 'Yes. Changing the layout typically adds plumbing, electrical or framing work compared with replacing cabinets and counters in the same spots.',
+        },
       ],
     },
     {
       slug: 'demolition',
       name: 'Demolition',
       shortDescription:
-        'Demolition work anywhere in the service area, which reaches St. Louis, Missouri and Evansville, Indiana. Call or send the contact form for a quote.',
+        'Interior tear-outs, outbuildings and whole structures taken down. Call or send the form with the address and what needs to come out.',
       priceFrom: null,
       priceNote: null,
       image: null,
@@ -239,6 +291,14 @@ const siteConfig = {
         {
           q: 'How do I get a demolition quote?',
           a: 'Call or send the contact form with the address and what needs to come out. Nothing is priced from a rate card, so we quote the job itself.',
+        },
+        {
+          q: 'What kinds of demolition do you take on?',
+          a: 'Interior tear-outs, sheds, garages and outbuildings, and whole structures are all demolition work. Call with the address and what needs to come out.',
+        },
+        {
+          q: 'What should I know before demolition starts?',
+          a: 'Utilities typically need to be disconnected, many towns require a permit, and older buildings can contain materials that need special handling.',
         },
       ],
     },
@@ -282,6 +342,22 @@ const siteConfig = {
     {
       q: 'Do you work outside Illinois?',
       a: 'Yes. The area reaches St. Louis, Missouri to the west and Evansville, Indiana to the east, both around an hour and a quarter from Mount Vernon.',
+    },
+    {
+      q: 'What is the difference between open-cell and closed-cell spray foam?',
+      a: 'Open-cell foam is typically softer and lighter and is often used in walls and attic roof decks. Closed-cell foam is typically denser and more rigid and is often used on roofs, pole barns and metal buildings.',
+    },
+    {
+      q: 'Where is spray foam insulation used?',
+      a: 'Typically in attic roof decks, exterior walls in new framing, pole barns, shops, garages, additions and crawl spaces.',
+    },
+    {
+      q: 'Can you insulate walls that are already finished?',
+      a: 'Yes, injection insulation is one of our services. It is typically used to fill closed wall cavities through small holes without opening the wall.',
+    },
+    {
+      q: 'What happens after I call for an estimate?',
+      a: 'We take your address and what you need, then arrange a look at the building and come back to you with a quote.',
     },
   ],
 

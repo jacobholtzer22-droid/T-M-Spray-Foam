@@ -3,19 +3,20 @@ import type { Crumb } from '@/lib/schema'
 
 /**
  * Interior page band. Owns the page's single <h1>, which is always derived from
- * config by the page template. Content files start at <h2>.
+ * config by the page template. Content files start at <h2>. Graphite band with
+ * a drawing-sheet grid so every inner page opens the same way.
  */
 export default function PageHeader({ title, intro, crumbs }: { title: string; intro?: string; crumbs?: readonly Crumb[] }) {
   return (
-    <section className="bg-primary-soft">
+    <section className="sheet-grid bg-primary text-on-primary">
       <div className="mx-auto max-w-page px-4 py-12 sm:px-6 md:py-16">
         {crumbs && crumbs.length > 1 && (
-          <nav aria-label="Breadcrumb" className="mb-4 text-sm text-muted">
+          <nav aria-label="Breadcrumb" className="mb-5 text-sm opacity-80">
             <ol className="flex flex-wrap gap-2">
               {crumbs.map((c, i) => (
                 <li key={c.path} className="flex gap-2">
                   {i < crumbs.length - 1 ? (
-                    <Link href={c.path} className="hover:text-primary">
+                    <Link href={c.path} className="underline-offset-2 hover:underline">
                       {c.name}
                     </Link>
                   ) : (
@@ -27,8 +28,8 @@ export default function PageHeader({ title, intro, crumbs }: { title: string; in
             </ol>
           </nav>
         )}
-        <h1 className="font-heading text-4xl font-bold leading-tight text-primary-dark md:text-5xl">{title}</h1>
-        {intro && <p className="mt-4 max-w-2xl text-lg text-muted">{intro}</p>}
+        <h1 className="max-w-4xl text-5xl font-bold uppercase leading-[1.02] md:text-7xl">{title}</h1>
+        {intro && <p className="mt-5 max-w-2xl text-lg opacity-90">{intro}</p>}
       </div>
     </section>
   )

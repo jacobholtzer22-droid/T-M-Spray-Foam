@@ -44,41 +44,36 @@ export interface Theme {
 }
 
 /**
- * T&M: the "Trade professional" direction from AGENT.md Phase 2b.
+ * T&M: "spec sheet" direction. Cool concrete-grey ground, graphite bands, one
+ * cobalt accent, condensed display type. Chosen after the competitor review in
+ * .research/COMPETITORS.md: every ranking local competitor is navy and red or
+ * black and yellow with a full-bleed hero, so this site goes light, technical
+ * and split-layout, and keeps the client's cream-foam and steel photographs on
+ * a neutral grey where they read as the subject.
  *
- * Why this one. Spray foam is an installed building trade bought on competence,
- * not on beauty, and the 69 client photographs are structure and texture rather
- * than scenery: framing, purlins, roof decks and stud bays. A deep navy-slate
- * grid holds those photographs without competing with them, and the cool base
- * makes the warm cream of the foam read as the subject on every page.
- *
- * One departure from the direction as written, and it is deliberate. Trade
- * professional normally gives visual emphasis to credentials, licensing and
- * response time. T&M has supplied none of those, so there is nothing to
- * emphasise and inventing a badge would be a lie. The weight goes to the work
- * and the phone number instead.
- *
- * Accent is a single brick red, used only on the primary button, the mobile
- * call bar and the eyebrow rule. Blue or red, never both, and well under 5%.
+ * The accent is used only on buttons, the mobile call bar and small numerals,
+ * well under 5% of any page. Off-white on the accent is 6.83:1 (WCAG AA body).
+ * The accent is never used as text on graphite (2.0:1); on dark bands the
+ * button carries an off-white ring instead.
  */
 const theme: Theme = {
   palette: {
-    primary: '#1B2A38',
-    primaryDark: '#121C26',
-    primarySoft: '#E7ECF1',
-    accent: '#B93A22',
-    accentDark: '#962D19',
-    bg: '#F4F2ED',
-    surface: '#FCFAF6',
-    ink: '#1A1E24',
-    muted: '#5B6572',
-    line: '#DCD8D0',
-    onPrimary: '#F4F2ED',
-    onAccent: '#F4F2ED',
+    primary: '#232A30',
+    primaryDark: '#161B1F',
+    primarySoft: '#E1E5E6',
+    accent: '#2C4BC4',
+    accentDark: '#2038A0',
+    bg: '#EEF0EE',
+    surface: '#F8F9F7',
+    ink: '#1C2227',
+    muted: '#55606A',
+    line: '#CBD1D2',
+    onPrimary: '#EEF0EE',
+    onAccent: '#F8F9F7',
   },
-  heroVariant: 'full-bleed',
-  radius: 0.25,
-  shadow: '0 1px 3px rgb(18 28 38 / 0.10)',
+  heroVariant: 'split',
+  radius: 0.5,
+  shadow: 'none',
 }
 
 export default theme

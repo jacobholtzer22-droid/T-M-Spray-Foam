@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { config } from '@/lib/config'
 import Img from './Img'
 
@@ -21,16 +22,26 @@ export function galleryWindow(seed: string, count: number): string[] {
 
 export default function Gallery({ heading = 'Recent Work', images = config.images.gallery }: { heading?: string; images?: readonly string[] }) {
   if (images.length === 0) return null
+  // Grid is one 2x2 lead plus fillers; 9 or 5 photos keep every row full.
+  const shown = images.length >= 9 ? images.slice(0, 9) : images.length >= 5 ? images.slice(0, 5) : images
   return (
-    <section className="bg-primary-dark text-on-primary">
+    <section className="sheet-grid bg-primary-dark text-on-primary">
       <div className="mx-auto max-w-page px-4 py-16 sm:px-6 md:py-24">
-        <h2 className="font-heading text-3xl font-bold md:text-4xl">{heading}</h2>
-        <div className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {images.map((name, i) => (
-            <figure key={name} className={`overflow-hidden rounded-site ${i === 0 ? 'sm:col-span-2 sm:row-span-2' : ''}`}>
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="eyebrow !text-on-primary opacity-70">Job photos</p>
+            <h2 className="mt-2 text-4xl font-bold md:text-5xl">{heading}</h2>
+          </div>
+          <Link href="/gallery" className="font-heading text-lg font-bold uppercase tracking-wider underline-offset-4 hover:underline">
+            See every photo
+          </Link>
+        </div>
+        <div className="mt-10 grid auto-rows-[9rem] grid-cols-2 gap-3 sm:auto-rows-[12rem] lg:auto-rows-[15rem] lg:grid-cols-4">
+          {shown.map((name, i) => (
+            <figure key={name} className={`overflow-hidden rounded-site ${i === 0 ? 'col-span-2 row-span-2' : ''}`}>
               <Img
                 name={name}
-                sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                sizes={i === 0 ? '(min-width: 1024px) 50vw, 100vw' : '(min-width: 1024px) 25vw, 50vw'}
                 className="h-full w-full object-cover"
               />
             </figure>

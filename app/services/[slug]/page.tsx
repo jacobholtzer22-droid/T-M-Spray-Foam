@@ -52,7 +52,7 @@ export default async function ServicePage({ params }: { params: { slug: string }
       <JsonLd data={faqPage(service.faqs)} />
       <JsonLd data={breadcrumbList(crumbs)} />
 
-      <PageHeader title={`${service.name} in ${config.primaryCity}`} intro={service.shortDescription} crumbs={crumbs} />
+      <PageHeader title={`${service.name} in ${config.primaryCity}, ${config.primaryState}`} intro={service.shortDescription} crumbs={crumbs} />
 
       {/* A service with no image and no pricing has nothing to put in the aside.
           Rendering the 2/3 + 1/3 grid anyway squeezes the body copy for no reason
