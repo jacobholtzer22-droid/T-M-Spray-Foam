@@ -6,6 +6,7 @@ import FaqAccordion from '@/components/FaqAccordion'
 import Img from '@/components/Img'
 import JsonLd from '@/components/JsonLd'
 import PageHeader from '@/components/PageHeader'
+import QuoteSection from '@/components/QuoteSection'
 import ServiceGrid from '@/components/ServiceGrid'
 import { config, getService } from '@/lib/config'
 import { loadContent, readFrontmatter } from '@/lib/content'
@@ -53,6 +54,8 @@ export default async function ServicePage({ params }: { params: { slug: string }
       <JsonLd data={breadcrumbList(crumbs)} />
 
       <PageHeader title={`${service.name} in ${config.primaryCity}, ${config.primaryState}`} intro={service.shortDescription} crumbs={crumbs} />
+
+      <QuoteSection />
 
       {/* A service with no image and no pricing has nothing to put in the aside.
           Rendering the 2/3 + 1/3 grid anyway squeezes the body copy for no reason
